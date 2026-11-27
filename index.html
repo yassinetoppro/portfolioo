@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil - Ahmed Yassine Jlassi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Poppins:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="haut">
+    <div class="entete-contenu">
+      <a class="logo" href="index.html">Ahmed Yassine Jlassi</a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Accueil</a></li>
+          <li><a href="competences.html">Compétences &amp; Parcours</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteneur">
+
+    <section class="presentation">
+      <img class="photo-profil" src="images/photo.jpg" alt="Photo de Ahmed Yassine Jlassi, souriant, dans le jardin de l'université">
+      <div>
+        <h1>Ahmed Yassine Jlassi</h1>
+        <p class="slogan">Étudiant en informatique, futur ingénieur en intelligence artificielle</p>
+        <p>
+          Je suis étudiant en première année (LCS 1) à l'ISIMA de Mahdia, et je viens de Djerba.
+          Je suis curieux, ambitieux et j'apprends vite.
+          J'aime les ordinateurs, le code et réparer du matériel cassé.
+          Mon objectif est de devenir ingénieur en IA.
+          Je recherche des projets et un stage pour apprendre et progresser.
+        </p>
+        <a class="bouton" href="contact.html">Me contacter</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Aperçu de mes réalisations</h2>
+      <div class="grille-cartes">
+        <article class="carte">
+          <img src="images/projet-portfolio.svg" alt="Symbole de code HTML en doré sur fond sombre">
+          <div class="carte-texte">
+            <h3>Mon portfolio</h3>
+            <p>Mon premier site web en HTML, CSS et JavaScript.</p>
+            <a href="realisations.html">Voir la réalisation</a>
+          </div>
+        </article>
+        <article class="carte">
+          <img src="images/projet-pc.svg" alt="Dessin d'un écran d'ordinateur en doré sur fond sombre">
+          <div class="carte-texte">
+            <h3>Dépannage de PC</h3>
+            <p>Réparation et entretien d'ordinateurs.</p>
+            <a href="realisations.html">Voir la réalisation</a>
+          </div>
+        </article>
+        <article class="carte">
+          <img src="images/projet-electronique.svg" alt="Dessin d'une puce électronique en doré sur fond sombre">
+          <div class="carte-texte">
+            <h3>Pièces électroniques</h3>
+            <p>Diagnostic de pièces cassées.</p>
+            <a href="realisations.html">Voir la réalisation</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Diaporama de mes projets</h2>
+      <div class="carrousel">
+        <article class="diapo">
+          <img src="images/projet-portfolio.svg" alt="Symbole de code HTML en doré sur fond sombre">
+          <h3>Mon portfolio</h3>
+          <p>Un site de 4 pages en HTML, CSS et JavaScript.</p>
+        </article>
+        <article class="diapo">
+          <img src="images/projet-pc.svg" alt="Dessin d'un écran d'ordinateur en doré sur fond sombre">
+          <h3>Dépannage de PC</h3>
+          <p>Nettoyage, diagnostic et réparation d'ordinateurs.</p>
+        </article>
+        <article class="diapo">
+          <img src="images/projet-electronique.svg" alt="Dessin d'une puce électronique en doré sur fond sombre">
+          <h3>Pièces électroniques</h3>
+          <p>Démontage et diagnostic de pièces cassées.</p>
+        </article>
+        <article class="diapo">
+          <img src="images/projet-code.svg" alt="Accolades de code en doré sur fond sombre">
+          <h3>Exercices de code</h3>
+          <p>Petits programmes pour m'entraîner en développement web.</p>
+        </article>
+
+        <div class="controles">
+          <button type="button" class="bouton" id="precedent">Précédent</button>
+          <div class="points">
+            <button type="button" class="point" data-numero="0" aria-label="Diapositive 1"></button>
+            <button type="button" class="point" data-numero="1" aria-label="Diapositive 2"></button>
+            <button type="button" class="point" data-numero="2" aria-label="Diapositive 3"></button>
+            <button type="button" class="point" data-numero="3" aria-label="Diapositive 4"></button>
+          </div>
+          <button type="button" class="bouton" id="suivant">Suivant</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="appel-action">
+      <h2>Travaillons ensemble</h2>
+      <p>Une question, une idée de projet ou une proposition de stage ?</p>
+      <a class="bouton" href="contact.html">Me contacter</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Ahmed Yassine Jlassi</p>
+    <ul class="liens-footer">
+      <li><a href="https://github.com/yassinetoppro">GitHub</a></li>
+      <li><a href="mailto:yassinetoppro@gmail.com">Email</a></li>
+    </ul>
+    <p><a href="#haut">Retour en haut</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

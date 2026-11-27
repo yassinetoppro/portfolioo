@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - Ahmed Yassine Jlassi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Poppins:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="haut">
+    <div class="entete-contenu">
+      <a class="logo" href="index.html">Ahmed Yassine Jlassi</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="competences.html">Compétences &amp; Parcours</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteneur">
+    <h1>Me contacter</h1>
+
+    <div class="contact-colonnes">
+
+      <section class="formulaire">
+        <h2>Écrivez-moi</h2>
+        <form id="formulaire-contact" novalidate>
+          <div class="champ">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom">
+            <span class="erreur" id="erreur-nom"></span>
+          </div>
+          <div class="champ">
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" name="prenom">
+            <span class="erreur" id="erreur-prenom"></span>
+          </div>
+          <div class="champ">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+            <span class="erreur" id="erreur-email"></span>
+          </div>
+          <div class="champ">
+            <label for="objet">Objet</label>
+            <select id="objet" name="objet">
+              <option value="">-- Choisir un objet --</option>
+              <option value="stage">Proposition de stage</option>
+              <option value="projet">Proposition de projet</option>
+              <option value="question">Question</option>
+              <option value="autre">Autre</option>
+            </select>
+            <span class="erreur" id="erreur-objet"></span>
+          </div>
+          <div class="champ">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6"></textarea>
+            <span class="erreur" id="erreur-message"></span>
+          </div>
+          <button type="submit" class="bouton">Envoyer</button>
+          <p class="confirmation" id="confirmation"></p>
+        </form>
+      </section>
+
+      <section class="coordonnees">
+        <h2>Mes coordonnées</h2>
+        <ul>
+          <li>Email : <a href="mailto:yassinetoppro@gmail.com">yassinetoppro@gmail.com</a></li>
+          <li>Ville : Mahdia (originaire de Djerba)</li>
+          <li>GitHub : <a href="https://github.com/yassinetoppro">github.com/yassinetoppro</a></li>
+        </ul>
+        <iframe class="carte-osm" title="Carte de Mahdia" src="https://www.openstreetmap.org/export/embed.html?bbox=11.03%2C35.48%2C11.09%2C35.53&amp;layer=mapnik"></iframe>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Ahmed Yassine Jlassi</p>
+    <ul class="liens-footer">
+      <li><a href="https://github.com/yassinetoppro">GitHub</a></li>
+      <li><a href="mailto:yassinetoppro@gmail.com">Email</a></li>
+    </ul>
+    <p><a href="#haut">Retour en haut</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

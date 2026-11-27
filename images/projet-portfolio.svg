@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#1a1a22"/>
+  <rect x="12" y="12" width="576" height="376" fill="none" stroke="#c9a24d" stroke-width="3"/>
+  <text x="300" y="250" text-anchor="middle" font-family="monospace" font-size="130" fill="#c9a24d">&lt;/&gt;</text>
+  <text x="300" y="350" text-anchor="middle" font-family="sans-serif" font-size="26" fill="#f2efe8">Mon portfolio</text>
+</svg>
